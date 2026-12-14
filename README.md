@@ -293,3 +293,8 @@ To rebuild the single-file executable using PyInstaller:
 python -m PyInstaller cea_wbr_final_lab.spec --noconfirm
 ```
 The compiled application will be generated in `dist/Unified_WBR_CEA_Lab.exe` and can be compressed into `dist/Unified_WBR_CEA_Lab_v1.0.0_win64.zip`.
+
+## Simulation Results
+
+![Al-Mg WBR BATES Internal Ballistics](docs/plots/cea_bates_ballistics.png)
+
